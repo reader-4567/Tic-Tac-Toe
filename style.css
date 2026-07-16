@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+main>h1 {
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+    text-shadow: 1.5px 1px 1px #38E4AE;
+}
+
+body {
+    background-color: #607466;
+}
+
+.box {
+    height: 110px;
+    width: 120px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 5rem;
+    background-color : #7BD389;
+    font-family: 'Tw Cen MT';
+    border-radius: 24px;
+    color: darkred;
+    box-shadow: 3px 2.5px 1px black;
+}
+
+.box:hover {
+    cursor: pointer;
+}
+
+.boxes {
+    display: flex;
+    flex-wrap: wrap;
+    width: 480px;
+    gap: 20px;
+    justify-content: center;
+}
+.container {
+    display: flex;
+    justify-content: center;
+}
+
+.rst {
+   border-radius: 9px;
+   border: 2px solid black;
+   padding: 4px;
+   font-family: 'Comic sans MS';
+   font-weight: 700;
+   background-color: #000000;
+    color: white;
+     box-shadow: 2.5px 2px 1px rgb(67, 62, 62);
+}
+
+.rst:hover {
+    cursor: pointer;
+}
+
+.bu {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.WinnerMsg {
+   text-align: center;
+   font-family: 'TW Cen MT';
+   font-size: 2em;
+   font-weight: 600;
+   text-shadow: 1.5px 1px 1px red;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   margin-top: 250px;
+}
+
+.DrawMsg {
+     text-align: center;
+   font-family: 'TW Cen MT';
+   font-size: 2em;
+   font-weight: 600;
+   text-shadow: 1.5px 1px 1px red;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   margin-top: 250px;
+}
+
+.new {
+    margin: 25px;
+    padding: 6px;
+    background-color: #000000;
+    color: white;
+    border-radius: 9px;
+    font-family: 'Comic Sans MS';
+    font-weight: 800;
+}
+
+.new:hover {
+    cursor: pointer;
+}
+
+.hide1 {
+    display: none;
+}
+
+.hide2 {
+    display: none;
+}
